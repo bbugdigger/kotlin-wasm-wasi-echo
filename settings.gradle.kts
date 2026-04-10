@@ -28,5 +28,4 @@ dependencyResolutionManagement {
     }
 }
 
-include(":shared")
 include(":wasmApp")
